@@ -1,38 +1,42 @@
+
+> inventario-tienda@1.0.0 test
+> node --test --experimental-test-coverage
+
 TAP version 13
 # Subtest: health y rutas desconocidas
 ok 1 - health y rutas desconocidas
   ---
-  duration_ms: 32.604333
+  duration_ms: 32.757038
   type: 'test'
   ...
 # Subtest: flujo completo: login, crear, editar, borrar
 ok 2 - flujo completo: login, crear, editar, borrar
   ---
-  duration_ms: 34.711676
+  duration_ms: 36.469951
   type: 'test'
   ...
 # Subtest: rechaza entradas inválidas y accesos sin permiso
 ok 3 - rechaza entradas inválidas y accesos sin permiso
   ---
-  duration_ms: 23.215111
+  duration_ms: 23.3648
   type: 'test'
   ...
 # Subtest: bloquea fuerza bruta en login
 ok 4 - bloquea fuerza bruta en login
   ---
-  duration_ms: 23.23931
+  duration_ms: 26.492411
   type: 'test'
   ...
 # Subtest: unitaria: limpia el nombre y acepta datos válidos
 ok 5 - unitaria: limpia el nombre y acepta datos válidos
   ---
-  duration_ms: 1.728407
+  duration_ms: 1.733184
   type: 'test'
   ...
 # Subtest: unitaria: rechaza nombre largo y cantidad decimal
 ok 6 - unitaria: rechaza nombre largo y cantidad decimal
   ---
-  duration_ms: 0.61038
+  duration_ms: 0.62318
   type: 'test'
   ...
 1..6
@@ -43,10 +47,17 @@ ok 6 - unitaria: rechaza nombre largo y cantidad decimal
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 423.208926
-----------|---------|----------|---------|---------|-------------------
-File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
-----------|---------|----------|---------|---------|-------------------
-All files |     100 |    93.54 |    87.5 |     100 |                   
- app.js   |     100 |    93.54 |    87.5 |     100 | 14,64-69          
-----------|---------|----------|---------|---------|-------------------
+# duration_ms 377.950346
+# start of coverage report
+# -----------------------------------------------------------------
+# file             | line % | branch % | funcs % | uncovered lines
+# -----------------------------------------------------------------
+# src              |        |          |         | 
+#  app.js          | 100.00 |    93.55 |   88.89 | 
+# test             |        |          |         | 
+#  app.test.js     | 100.00 |   100.00 |  100.00 | 
+#  validar.test.js | 100.00 |   100.00 |  100.00 | 
+# -----------------------------------------------------------------
+# all files        | 100.00 |    95.00 |   95.24 | 
+# -----------------------------------------------------------------
+# end of coverage report
