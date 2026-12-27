@@ -41,14 +41,7 @@ export function crearApp({ clave, silencio = false }) {
     return [200, { token }];
   }
 
-  async function rutas(req) {
-    const { method, url } = req;
-    if (method === 'GET' && url === '/health') return [200, { estado: 'ok', uptime: process.uptime() }];
-    if (method === 'POST' && url === '/login') return login(req);
-    if (method === 'GET' && url === '/productos') return [200, [...productos.values()]];
-    const id = Number(/^\/productos\/(\d+)$/.exec(url)?.[1]);
-    const escribe = (method === 'POST' && url === '/productos') || (id && ['PUT', 'DELETE'].includes(method));
-    if (!escribe) throw fallo(404, 'No encontrado');
+  async function escribir(req, method, id) {
     if (!tokens.has(req.headers.authorization?.replace('Bearer ', ''))) throw fallo(401, 'No autorizado');
     if (id && !productos.has(id)) throw fallo(404, 'Producto no existe');
     if (method === 'DELETE') { productos.delete(id); return [200, { eliminado: id }]; }
@@ -56,6 +49,22 @@ export function crearApp({ clave, silencio = false }) {
     if (!id) siguiente++;
     productos.set(producto.id, producto);
     return [id ? 200 : 201, producto];
+  }
+
+  const fijas = {
+    'GET /health': () => [200, { estado: 'ok', uptime: process.uptime() }],
+    'GET /productos': () => [200, [...productos.values()]],
+    'POST /login': login,
+    'POST /productos': (req) => escribir(req, 'POST', 0),
+  };
+
+  async function rutas(req) {
+    const { method, url } = req;
+    const fija = fijas[`${method} ${url}`];
+    if (fija) return fija(req);
+    const id = Number(/^\/productos\/(\d+)$/.exec(url)?.[1]);
+    if (id && ['PUT', 'DELETE'].includes(method)) return escribir(req, method, id);
+    throw fallo(404, 'No encontrado');
   }
 
   return http.createServer(async (req, res) => {
