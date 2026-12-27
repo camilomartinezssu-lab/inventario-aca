@@ -1,0 +1,1 @@
+{"name":"inventario-tienda","version":"1.0.0","type":"module","scripts":{"start":"node src/server.js","lint":"eslint src test carga.js","test":"node --test --experimental-test-coverage","carga":"node carga.js"},"devDependencies":{"@eslint/js":"^10.0.1","eslint":"^10.17.0","globals":"^17.15.1"}}
