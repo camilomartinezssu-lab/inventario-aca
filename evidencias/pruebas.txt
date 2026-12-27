@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: health y rutas desconocidas
+ok 1 - health y rutas desconocidas
+  ---
+  duration_ms: 32.604333
+  type: 'test'
+  ...
+# Subtest: flujo completo: login, crear, editar, borrar
+ok 2 - flujo completo: login, crear, editar, borrar
+  ---
+  duration_ms: 34.711676
+  type: 'test'
+  ...
+# Subtest: rechaza entradas inválidas y accesos sin permiso
+ok 3 - rechaza entradas inválidas y accesos sin permiso
+  ---
+  duration_ms: 23.215111
+  type: 'test'
+  ...
+# Subtest: bloquea fuerza bruta en login
+ok 4 - bloquea fuerza bruta en login
+  ---
+  duration_ms: 23.23931
+  type: 'test'
+  ...
+# Subtest: unitaria: limpia el nombre y acepta datos válidos
+ok 5 - unitaria: limpia el nombre y acepta datos válidos
+  ---
+  duration_ms: 1.728407
+  type: 'test'
+  ...
+# Subtest: unitaria: rechaza nombre largo y cantidad decimal
+ok 6 - unitaria: rechaza nombre largo y cantidad decimal
+  ---
+  duration_ms: 0.61038
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 423.208926
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |     100 |    93.54 |    87.5 |     100 |                   
+ app.js   |     100 |    93.54 |    87.5 |     100 | 14,64-69          
+----------|---------|----------|---------|---------|-------------------

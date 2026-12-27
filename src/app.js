@@ -14,7 +14,7 @@ async function leerJson(req) {
   try { return JSON.parse(cuerpo) ?? {}; } catch { throw fallo(400, 'JSON inválido'); }
 }
 
-function validar({ nombre, cantidad, precio } = {}) {
+export function validar({ nombre, cantidad, precio } = {}) {
   if (typeof nombre !== 'string' || !nombre.trim() || nombre.length > 80) throw fallo(400, 'Nombre inválido');
   if (!Number.isInteger(cantidad) || cantidad < 0) throw fallo(400, 'Cantidad inválida');
   if (!Number.isFinite(precio) || precio < 0) throw fallo(400, 'Precio inválido');

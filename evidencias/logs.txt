@@ -1,0 +1,3 @@
+{"time":"2026-12-27T18:32:47.548Z","level":"info","msg":"request","method":"GET","url":"/productos","status":200}
+{"time":"2026-12-27T18:32:48.843Z","level":"info","msg":"request","method":"GET","url":"/health","status":200}
+{"time":"2026-12-27T18:32:48.850Z","level":"info","msg":"request","method":"POST","url":"/login","status":400}

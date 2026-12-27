@@ -1,0 +1,2 @@
+{"estado":"ok","uptime":2.386847482}
+{"error":"JSON inválido"}

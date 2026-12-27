@@ -1,0 +1,18 @@
+
+/home/claude/inv/src/_base.js
+   3:1   error  Unexpected var, use let or const instead  no-var
+   4:1   error  Unexpected var, use let or const instead  no-var
+   6:3   error  Unexpected var, use let or const instead  no-var
+   9:17  error  Expected '===' and instead saw '=='       eqeqeq
+   9:32  error  Unexpected var, use let or const instead  no-var
+   9:67  error  Expected '===' and instead saw '=='       eqeqeq
+  10:22  error  Expected '===' and instead saw '=='       eqeqeq
+  10:52  error  Expected '===' and instead saw '=='       eqeqeq
+  11:22  error  Expected '===' and instead saw '=='       eqeqeq
+  11:52  error  Expected '===' and instead saw '=='       eqeqeq
+  12:37  error  Expected '!==' and instead saw '!='       eqeqeq
+  13:7   error  Unexpected var, use let or const instead  no-var
+
+✖ 12 problems (12 errors, 0 warnings)
+  5 errors and 0 warnings potentially fixable with the `--fix` option.
+
