@@ -1,0 +1,10 @@
+base { peticiones: 2000, errores: 0, p95_ms: 21.4, rps: 1927 }
+nuevo { peticiones: 2000, errores: 0, p95_ms: 24.5, rps: 1738 }
+base { peticiones: 2000, errores: 0, p95_ms: 24.3, rps: 1896 }
+nuevo { peticiones: 2000, errores: 0, p95_ms: 24.3, rps: 1765 }
+base { peticiones: 2000, errores: 0, p95_ms: 22.8, rps: 1898 }
+nuevo { peticiones: 2000, errores: 0, p95_ms: 23, rps: 1838 }
+base { peticiones: 2000, errores: 0, p95_ms: 22.5, rps: 1947 }
+nuevo { peticiones: 2000, errores: 0, p95_ms: 24.9, rps: 1783 }
+base { peticiones: 2000, errores: 0, p95_ms: 23.4, rps: 1971 }
+nuevo { peticiones: 2000, errores: 0, p95_ms: 23.8, rps: 1792 }
